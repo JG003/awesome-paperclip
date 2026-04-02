@@ -43,6 +43,7 @@ Bots, bundles, and helper tools for the Paperclip ecosystem.
 
 - [oh-my-paperclip](https://github.com/gsxdsm/oh-my-paperclip) - The go-to bundle of Paperclip plugins.
 - [paperclip-discord-bot](https://github.com/rekon307/paperclip-discord-bot) - Discord bot for the Paperclip community — GitHub OAuth contributor roles and daily AI summaries.
+- [Paperclip Pantheon](https://github.com/JG003/paperclip-pantheon-es) - Framework completo de fuerza laboral IA para operar una empresa con 21 agentes especializados de enfoque profundo, un consejo estratégico de 5 miembros, y un CEO, cada uno con sus archivos HEARTBEAT y SOUL únicos — todos nombrados según la mitología griega porque las identidades codifican las funciones.
 
 ## Resources
 
